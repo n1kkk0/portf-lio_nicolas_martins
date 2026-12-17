@@ -1,0 +1,133 @@
+/* Tablet e celular */
+@media (max-width: 1100px) {
+    .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+    .section { padding: 85px 0; }
+
+    .menu-toggle {
+        display: block;
+        position: relative;
+        z-index: 2;
+        padding: 10px;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 5% 22px;
+        background: var(--background);
+        border-bottom: 1px solid var(--border);
+        max-height: calc(100svh - 85px);
+        overflow-y: auto;
+    }
+
+    .nav-links.active { display: flex; }
+    .nav-links a { padding: 12px 0; }
+    .nav-socials { margin: 4px 0 0; gap: 14px; }
+    .nav-socials a { padding: 0; width: 40px; height: 40px; }
+    .menu-toggle.active span:first-child { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle.active span:nth-child(2) { opacity: 0; }
+    .menu-toggle.active span:last-child { transform: translateY(-7px) rotate(-45deg); }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        min-height: auto;
+        padding-top: 120px;
+        padding-bottom: 65px;
+    }
+
+    .hero-visual { min-height: 410px; }
+    .hero-showcase { width: 100%; max-width: 520px; }
+    .about-content { gap: 40px; }
+    .tech-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact-inner { gap: 25px; }
+    .contact-decoration { font-size: 6rem; }
+}
+
+@media (max-width: 650px) {
+    .navbar { min-height: 72px; }
+    .nav-links { max-height: calc(100svh - 72px); }
+    .section { padding: 55px 0; }
+    .section-heading { margin-bottom: 30px; }
+    .section-heading h2 { font-size: 1.85rem; }
+    .section-description { font-size: 0.88rem; line-height: 1.65; }
+    .hero { gap: 12px; padding-top: 100px; padding-bottom: 48px; }
+    .availability { padding: 7px 12px; margin-bottom: 18px; font-size: 0.68rem; }
+    .hero-intro { margin-bottom: 12px; font-size: 0.68rem; letter-spacing: 2px; }
+    .hero h1 { font-size: clamp(1.9rem, 7vw, 2.35rem); letter-spacing: -1.4px; }
+    .hero-description { margin-top: 18px; font-size: 0.88rem; line-height: 1.7; }
+    .hero-buttons { gap: 10px; margin-top: 22px; }
+    .hero-buttons .btn { min-height: 44px; padding: 10px 16px; font-size: 0.78rem; }
+    .hero-visual { min-height: 0; padding: 12px 0 0; }
+    .hero-showcase { max-width: 400px; }
+    .showcase-caption { margin-left: 0; }
+    .about-content,
+    .projects-grid { grid-template-columns: minmax(0, 1fr); }
+    .projects-grid {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        overscroll-behavior-inline: contain;
+        scrollbar-width: none;
+        padding-bottom: 6px;
+    }
+    .projects-grid::-webkit-scrollbar { display: none; }
+    .projects-grid .project-card {
+        flex: 0 0 88%;
+        scroll-snap-align: start;
+    }
+    .projects-grid .project-card.reveal { opacity: 1; translate: none; }
+    .projects-note { margin-top: 22px; }
+    .about-text p { font-size: 0.88rem; line-height: 1.7; }
+    .about-text p:first-child { font-size: 1rem; }
+    .tech-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .projects-heading { align-items: flex-start; flex-direction: column; gap: 15px; }
+    .project-card { min-height: 350px; }
+    .project-info h3 { font-size: 1.35rem; }
+    .project-info p { font-size: 0.8rem; line-height: 1.65; }
+    .contact h2 { font-size: 2.1rem; }
+    .contact-content p { font-size: 0.88rem; line-height: 1.7; }
+    .contact-decoration { display: none; }
+    .footer-content { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+    .footer-content .logo,
+    .footer-content > p,
+    .footer-content .back-top { justify-self: start; text-align: left; }
+}
+
+@media (max-width: 400px) {
+    .logo-name { font-size: 0.7rem; }
+    .logo-subtitle { font-size: 0.55rem; }
+    .showcase-eyebrow { font-size: 0.55rem; }
+    .showcase-name { font-size: 0.82rem; }
+    .showcase-control { width: 30px; height: 34px; }
+    .showcase-dots button { height: 34px; }
+    .tech-grid { grid-template-columns: minmax(0, 1fr); }
+    .tech-card { padding: 22px; }
+    .project-card { padding: 20px; }
+    .contact h2 { font-size: 2rem; }
+    .whatsapp-float { right: 16px; bottom: 16px; width: 52px; height: 52px; }
+}
+
+@media (hover: none) {
+    .project-card:hover,
+    .tech-card:hover,
+    .btn:hover { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-links,
+    .menu-toggle span,
+    .showcase-slide,
+    .showcase-control,
+    .showcase-dots button { transition: none !important; animation: none !important; }
+}

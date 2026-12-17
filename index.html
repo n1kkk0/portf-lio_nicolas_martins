@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nicolas Martins | Web Developer</title>
+
+    <meta name="description" content="Portfólio de Nicolas Martins. Desenvolvedor web e estudante de Análise e Desenvolvimento de Sistemas.">
+    <meta name="author" content="Nicolas Martins">
+    <meta name="theme-color" content="#0A0A0F">
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- VERCEL WEB ANALYTICS -->
+    <script>
+        window.va = window.va || function () {
+            (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="#inicio" class="logo">
+
+                <span class="logo-code">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-slash"></span>
+                    <span class="logo-bracket">&gt;</span>
+                </span>
+
+                <span class="logo-text">
+                    <span class="logo-name">NICOLAS MARTINS</span>
+                    <span class="logo-subtitle">WEB DEVELOPER</span>
+                </span>
+
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Abrir menu"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato" class="nav-contact">Contato</a>
+                <div class="nav-socials">
+                    <a href="https://www.linkedin.com/in/nicolasmartins0001/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Nicolas Martins, abre em nova aba">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.instagram.com/nicolasmartinsdev/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Nicolas Martins, abre em nova aba">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero section container" id="inicio">
+
+            <div class="hero-content">
+
+                <div class="availability">
+
+                    <span class="availability-dot"></span>
+
+                    Construindo soluções digitais
+
+                </div>
+
+                <p class="hero-intro">
+                    OLÁ, EU SOU NICOLAS MARTINS
+                </p>
+
+                <h1>
+                    Transformo ideias em
+                    <span class="highlight">experiências digitais.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Desenvolvedor web e estudante de Análise e
+                    Desenvolvimento de Sistemas. Busco transformar
+                    ideias em soluções digitais funcionais,
+                    combinando tecnologia, criatividade e
+                    aprendizado constante.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projetos" class="btn btn-primary">
+
+                        Explorar projetos
+
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <a href="#contato" class="btn btn-secondary">
+
+                        Vamos conversar
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- VITRINE DE PROJETOS -->
+            <div class="hero-visual">
+                <div class="visual-glow" aria-hidden="true"></div>
+                <div class="hero-showcase" id="hero-showcase" role="region" aria-label="Projetos em destaque">
+                    <div class="showcase-stage">
+                        <a class="showcase-slide" data-position="0" data-name="Achei Pra Ti"
+                           href="https://site-achei-pra-ti.vercel.app/" target="_blank" rel="noopener noreferrer"
+                           aria-label="Visitar Achei Pra Ti, abre em nova aba">
+                            <img src="images/achei-pra-ti.png" width="1440" height="900"
+                                 alt="" fetchpriority="high">
+                        </a>
+                        <a class="showcase-slide" data-position="1" data-name="Site do ICC"
+                           href="https://icc-instituto-de-cardiopatia-congen.vercel.app/" target="_blank" rel="noopener noreferrer"
+                           aria-label="Mostrar Site do ICC na frente">
+                            <img src="images/site-icc.png" width="1440" height="900"
+                                 alt="" loading="lazy">
+                        </a>
+                        <a class="showcase-slide" data-position="2" data-name="Atacado Multipreço"
+                           href="https://atacadomultipreco.vercel.app/" target="_blank" rel="noopener noreferrer"
+                           aria-label="Mostrar Atacado Multipreço na frente">
+                            <img src="images/atacado-multipreco.png" width="1440" height="900"
+                                 alt="" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="showcase-caption">
+                        <div class="showcase-label">
+                            <span class="showcase-eyebrow">PROJETOS EM DESTAQUE</span>
+                            <span class="showcase-name" id="showcase-name" aria-live="polite">Achei Pra Ti</span>
+                        </div>
+                        <div class="showcase-controls">
+                            <button class="showcase-control" type="button" data-showcase-prev aria-label="Projeto anterior">
+                                <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                            </button>
+                            <div class="showcase-dots" aria-label="Escolher projeto">
+                                <button class="is-active" type="button" data-showcase-dot="0" aria-label="Mostrar Achei Pra Ti" aria-current="true"></button>
+                                <button type="button" data-showcase-dot="1" aria-label="Mostrar Site do ICC" aria-current="false"></button>
+                                <button type="button" data-showcase-dot="2" aria-label="Mostrar Atacado Multipreço" aria-current="false"></button>
+                            </div>
+                            <button class="showcase-control" type="button" data-showcase-next aria-label="Próximo projeto">
+                                <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SOBRE MIM -->
+
+        <section class="about section" id="sobre">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        01 / SOBRE MIM
+                    </span>
+
+                    <h2>
+                        Um pouco sobre
+                        <span class="highlight">quem sou.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Tecnologia, curiosidade e vontade de
+                        transformar ideias em soluções.
+                    </p>
+
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+
+                        <p>
+                            Sou estudante de Análise e Desenvolvimento
+                            de Sistemas e entusiasta da tecnologia,
+                            sempre buscando entender como as coisas
+                            funcionam por trás das interfaces,
+                            aplicações e sistemas.
+                        </p>
+
+                        <p>
+                            Tenho interesse em desenvolvimento web,
+                            criação de aplicações e construção de
+                            soluções que unam funcionalidade,
+                            organização e uma boa experiência
+                            para o usuário.
+                        </p>
+
+                        <p>
+                            Acredito que cada projeto é uma oportunidade
+                            de aprender algo novo, evoluir tecnicamente
+                            e transformar ideias em algo real.
+                        </p>
+
+                    </div>
+
+                    <div class="about-highlights">
+
+                        <div class="highlight-item">
+
+                            <span class="highlight-number">01</span>
+
+                            <div>
+
+                                <h3>Desenvolvimento</h3>
+
+                                <p>
+                                    Construindo soluções web,
+                                    interfaces e aplicações funcionais.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="highlight-item">
+
+                            <span class="highlight-number">02</span>
+
+                            <div>
+
+                                <h3>Aprendizado contínuo</h3>
+
+                                <p>
+                                    Evoluindo conhecimentos e explorando
+                                    novas tecnologias.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="highlight-item">
+
+                            <span class="highlight-number">03</span>
+
+                            <div>
+
+                                <h3>Visão de sistema</h3>
+
+                                <p>
+                                    Interesse na lógica, estrutura
+                                    e funcionamento das aplicações.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TECNOLOGIAS -->
+
+        <section class="technologies section" id="tecnologias">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        02 / TECNOLOGIAS
+                    </span>
+
+                    <h2>
+                        Ferramentas que utilizo
+                        <span class="highlight">para construir.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Tecnologias e ferramentas que fazem parte
+                        da minha jornada de desenvolvimento.
+                    </p>
+
+                </div>
+
+                <div class="tech-grid">
+
+                    <!-- HTML -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fab fa-html5"></i>
+                        </div>
+
+                        <h3>HTML5</h3>
+
+                        <p>
+                            Estruturação de páginas e aplicações web.
+                        </p>
+
+                    </div>
+
+                    <!-- CSS -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+
+                        <h3>CSS3</h3>
+
+                        <p>
+                            Estilização, layouts e responsividade.
+                        </p>
+
+                    </div>
+
+                    <!-- JAVASCRIPT -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fab fa-js"></i>
+                        </div>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Interatividade e funcionalidades web.
+                        </p>
+
+                    </div>
+
+                    <!-- C# -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fas fa-code"></i>
+                        </div>
+
+                        <h3>C#</h3>
+
+                        <p>
+                            Lógica de programação e desenvolvimento.
+                        </p>
+
+                    </div>
+
+                    <!-- ASP.NET -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fas fa-server"></i>
+                        </div>
+
+                        <h3>ASP.NET</h3>
+
+                        <p>
+                            Desenvolvimento web e aplicações backend.
+                        </p>
+
+                    </div>
+
+                    <!-- SQL -->
+
+                    <div class="tech-card">
+
+                        <div class="tech-symbol">
+                            <i class="fas fa-database"></i>
+                        </div>
+
+                        <h3>SQL</h3>
+
+                        <p>
+                            Consultas, manipulação e organização de dados.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+
+        <section class="projects section" id="projetos">
+
+            <div class="container">
+
+                <div class="projects-heading">
+
+                    <div class="section-heading">
+
+                        <span class="section-label">
+                            03 / PROJETOS
+                        </span>
+
+                        <h2>
+                            Projetos que transformam
+                            <span class="highlight">ideias em realidade.</span>
+                        </h2>
+
+                        <p class="section-description">
+                            Projetos e experiências práticas que fazem
+                            parte da minha jornada.
+                        </p>
+
+                    </div>
+
+                    <span class="project-number">
+                        03 PROJETOS
+                    </span>
+
+                </div>
+
+                <div class="projects-grid" role="region" aria-label="Projetos" tabindex="0">
+
+                    <!-- ACHEI PRA TI -->
+
+                    <a href="https://site-achei-pra-ti.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-card">
+
+                        <div class="project-top">
+
+                            <span class="project-number">
+                                01 / WEB PROJECT
+                            </span>
+
+                            <span class="project-arrow">
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="project-icon">
+                            <img src="images/logos/achei-pra-ti.webp" alt="" loading="lazy">
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                DESENVOLVIMENTO WEB
+                            </span>
+
+                            <h3>Achei Pra Ti</h3>
+
+                            <p>
+                                Website desenvolvido para divulgação
+                                de ofertas, cupons e promoções,
+                                conectando usuários a oportunidades
+                                e produtos por meio de uma experiência
+                                digital simples e intuitiva.
+                            </p>
+
+                        </div>
+
+                        <div class="project-technologies">
+
+                            <span>Website</span>
+                            <span>Promoções</span>
+                            <span>Projeto pessoal</span>
+
+                        </div>
+
+                        <div class="project-footer">
+
+                            <span>VISITAR PROJETO</span>
+
+                            <span>
+                                <i class="fas fa-arrow-right"></i>
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- SITE DO ICC -->
+                    <a href="https://icc-instituto-de-cardiopatia-congen.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-card">
+
+                        <div class="project-top">
+                            <span class="project-number">02 / WEB PROJECT</span>
+                            <span class="project-arrow" aria-hidden="true">
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+
+                        <div class="project-icon" aria-hidden="true">
+                            <img src="images/logos/icc.webp" alt="" loading="lazy">
+                        </div>
+
+                        <div class="project-info">
+                            <span class="project-category">DESENVOLVIMENTO WEB</span>
+                            <h3>Site do ICC</h3>
+                            <p>
+                                Site institucional do Instituto de Cardiopatia
+                                Congênita, criado para apresentar sua missão,
+                                oferecer informação e conectar famílias aos
+                                canais de acolhimento e apoio.
+                            </p>
+                        </div>
+
+                        <div class="project-technologies">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <span>VISITAR PROJETO</span>
+                            <span aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+
+                    </a>
+
+                    <!-- ATACADO MULTIPREÇO -->
+                    <a href="https://atacadomultipreco.vercel.app/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-card">
+
+                        <div class="project-top">
+                            <span class="project-number">03 / WEB PROJECT</span>
+                            <span class="project-arrow" aria-hidden="true">
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </div>
+
+                        <div class="project-icon project-icon--wide" aria-hidden="true">
+                            <img src="images/logos/atacado-invertido.png" alt="" loading="lazy">
+                        </div>
+
+                        <div class="project-info">
+                            <span class="project-category">DESENVOLVIMENTO WEB</span>
+                            <h3>Atacado Multipreço</h3>
+                            <p>
+                                Site institucional demonstrativo para um atacado
+                                de variedades em São Leopoldo. Apresenta as
+                                categorias de produtos, a história da empresa
+                                e os canais de contato para clientes.
+                            </p>
+                        </div>
+
+                        <div class="project-technologies">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <span>VISITAR PROJETO</span>
+                            <span aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+                <div class="projects-note">
+
+                    <p>
+
+                        <span class="highlight">
+                            Mais projetos em desenvolvimento.
+                        </span>
+
+                        Novas ideias, desafios e soluções serão
+                        adicionados por aqui em breve.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+
+        <section class="contact section" id="contato">
+
+            <div class="container contact-inner">
+
+                <div class="contact-content">
+
+                    <span class="section-label">
+                        04 / CONTATO
+                    </span>
+
+                    <h2>
+                        Vamos transformar
+                        <span class="highlight">ideias em projetos?</span>
+                    </h2>
+
+                    <p>
+                        Tem uma ideia, projeto ou oportunidade?
+                        Estou aberto a conversar, conhecer novos
+                        desafios e construir soluções.
+                    </p>
+
+                    
+<div class="contact-buttons">
+
+    <!-- WHATSAPP -->
+
+    <a href="https://wa.me/5551981674552"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-primary">
+
+        <i class="fab fa-whatsapp"></i>
+
+        WhatsApp
+
+    </a>
+
+    <!-- EMAIL -->
+
+    <a href="mailto:martinss.nicolass@gmail.com?subject=Contato%20via%20Portf%C3%B3lio"
+   class="btn btn-secondary">
+
+    <i class="fas fa-envelope"></i>
+
+    E-mail
+
+</a>
+
+    <!-- LINKEDIN -->
+
+    <a href="https://www.linkedin.com/in/nicolasmartins0001/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="btn btn-secondary">
+
+        <i class="fab fa-linkedin-in"></i>
+
+        LinkedIn
+
+    </a>
+
+</div>
+
+
+                </div>
+
+                <div class="contact-decoration" aria-hidden="true">
+
+                    &lt;<span>/</span>&gt;
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">
+
+                <span class="logo-code">
+
+                    <span class="logo-bracket">&lt;</span>
+
+                    <span class="logo-slash"></span>
+
+                    <span class="logo-bracket">&gt;</span>
+
+                </span>
+
+                <span class="logo-text">
+
+                    <span class="logo-name">
+                        NICOLAS MARTINS
+                    </span>
+
+                    <span class="logo-subtitle">
+                        WEB DEVELOPER
+                    </span>
+
+                </span>
+
+            </a>
+
+            <p>
+                Código que cria. Design que conecta.
+            </p>
+
+            <a href="#inicio" class="back-top">
+
+                VOLTAR AO TOPO
+
+                <i class="fas fa-arrow-up"></i>
+
+            </a>
+
+        </div>
+
+        <div class="container">
+
+            <p class="footer-copyright">
+
+                &copy; <span id="current-year">2026</span>
+                Nicolas Martins. Todos os direitos reservados.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/5551981674552" target="_blank" rel="noopener noreferrer"
+       aria-label="Conversar com Nicolas pelo WhatsApp, abre em nova aba">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
